@@ -1,0 +1,1159 @@
+/*====================================
+    Fahed Phone Premium Website
+=====================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+}
+
+:root{
+
+    --primary:#0d6efd;
+    --secondary:#0056d2;
+    --dark:#101828;
+    --light:#ffffff;
+    --gray:#667085;
+    --bg:#f5f7fb;
+    --border:#e5e7eb;
+
+    --radius:18px;
+
+    --shadow:
+    0 10px 35px rgba(0,0,0,.08);
+
+    --transition:.35s;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:var(--bg);
+
+    color:var(--dark);
+
+    overflow-x:hidden;
+
+    line-height:1.8;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/*=====================
+ Header
+======================*/
+
+.header{
+
+    position:fixed;
+
+    top:0;
+
+    right:0;
+
+    width:100%;
+
+    background:#ffffffee;
+
+    backdrop-filter:blur(14px);
+
+    z-index:999;
+
+    box-shadow:0 5px 25px rgba(0,0,0,.05);
+
+}
+
+.header .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:85px;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:var(--primary);
+
+    font-size:30px;
+
+    font-weight:800;
+
+}
+
+.logo i{
+
+    font-size:34px;
+
+}
+
+.navbar ul{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+.navbar a{
+
+    color:var(--dark);
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.navbar a:hover{
+
+    color:var(--primary);
+
+}
+
+.header-actions{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+#theme-toggle,
+
+.menu-btn{
+
+    width:46px;
+
+    height:46px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    color:#fff;
+
+    background:var(--primary);
+
+    transition:.3s;
+
+}
+
+#theme-toggle:hover,
+
+.menu-btn:hover{
+
+    transform:scale(1.08);
+
+}
+
+/*=====================
+ Hero
+======================*/
+
+.hero{
+
+    padding:170px 0 110px;
+
+}
+
+.hero-content{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+.badge{
+
+    display:inline-block;
+
+    background:#dbeafe;
+
+    color:var(--primary);
+
+    padding:8px 20px;
+
+    border-radius:30px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    color:var(--gray);
+
+    margin-bottom:30px;
+
+    font-size:18px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 36px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+    font-weight:700;
+
+}
+
+.btn:hover{
+
+    background:var(--secondary);
+
+    transform:translateY(-5px);
+
+}
+
+.btn-outline{
+
+    background:transparent;
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+}
+
+.btn-outline:hover{
+
+    color:#fff;
+
+    background:var(--primary);
+
+}
+
+.hero-image img{
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+/*=====================
+ Animation
+======================*/
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-20px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=====================
+ Features
+======================*/
+
+.features{
+
+    padding:80px 0;
+
+}
+
+.feature-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.feature-box{
+
+    background:#fff;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    transition:.35s;
+
+}
+
+.feature-box:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.feature-box i{
+
+    font-size:45px;
+
+    color:var(--primary);
+
+    margin-bottom:18px;
+
+}
+
+.feature-box h3{
+
+    margin-bottom:10px;
+
+}
+
+.feature-box p{
+
+    color:var(--gray);
+
+}
+/*=====================
+ Section Title
+======================*/
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title span{
+
+    display:inline-block;
+
+    color:var(--primary);
+
+    font-weight:700;
+
+    font-size:18px;
+
+    margin-bottom:10px;
+
+}
+
+.section-title h2{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.section-title p{
+
+    color:var(--gray);
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+/*=====================
+ Phones
+======================*/
+
+.phones{
+
+    padding:100px 0;
+
+    background:#fff;
+
+}
+
+.phone-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.phone-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:var(--transition);
+
+}
+
+.phone-card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+.phone-card img{
+
+    width:220px;
+
+    height:220px;
+
+    object-fit:contain;
+
+    margin:auto;
+
+}
+
+.discount{
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    background:#ff3b30;
+
+    color:#fff;
+
+    padding:6px 14px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+}
+
+.phone-card h3{
+
+    margin:20px 0 8px;
+
+    font-size:24px;
+
+}
+
+.phone-card p{
+
+    color:var(--gray);
+
+    margin-bottom:12px;
+
+}
+
+.price{
+
+    display:block;
+
+    color:var(--primary);
+
+    font-size:28px;
+
+    font-weight:800;
+
+    margin-bottom:18px;
+
+}
+
+.btn-card{
+
+    display:inline-block;
+
+    padding:12px 28px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+    font-weight:700;
+
+}
+
+.btn-card:hover{
+
+    background:var(--secondary);
+
+}
+
+/*=====================
+ Services
+======================*/
+
+.services{
+
+    padding:100px 0;
+
+}
+
+.service-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:30px;
+
+}
+
+.service-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.service-card i{
+
+    font-size:50px;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.service-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.service-card p{
+
+    color:var(--gray);
+
+}
+
+/*=====================
+ Accessories
+======================*/
+
+.accessories{
+
+    padding:100px 0;
+
+    background:#fff;
+
+}
+
+.accessories-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+}
+
+.accessory-card{
+
+    background:#fff;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.accessory-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.accessory-card img{
+
+    width:170px;
+
+    height:170px;
+
+    object-fit:contain;
+
+    margin:auto;
+
+}
+
+.accessory-card h3{
+
+    margin-top:20px;
+
+    font-size:22px;
+
+}
+/*=====================
+ Reviews
+======================*/
+
+.reviews{
+
+    padding:100px 0;
+
+    background:var(--bg);
+
+}
+
+.reviews-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+}
+
+.review-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.review-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.review-card img{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin:0 auto 20px;
+
+    border:4px solid var(--primary);
+
+}
+
+.review-card h3{
+
+    margin-bottom:10px;
+
+}
+
+.stars{
+
+    color:#ffc107;
+
+    margin-bottom:15px;
+
+}
+
+.review-card p{
+
+    color:var(--gray);
+
+}
+
+/*=====================
+ FAQ
+======================*/
+
+.faq{
+
+    padding:100px 0;
+
+    background:#fff;
+
+}
+
+.faq-item{
+
+    max-width:850px;
+
+    margin:20px auto;
+
+    background:#fff;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+}
+
+.faq-question{
+
+    width:100%;
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:20px;
+
+    text-align:right;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    font-weight:700;
+
+}
+
+.faq-answer{
+
+    padding:20px;
+
+    color:var(--gray);
+
+}
+
+/*=====================
+ Contact
+======================*/
+
+.contact{
+
+    padding:100px 0;
+
+    background:var(--bg);
+
+}
+
+.contact-content{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:40px;
+
+}
+
+.contact-form{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.contact-form input,
+
+.contact-form textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+.contact-form textarea{
+
+    resize:none;
+
+    height:170px;
+
+}
+
+.contact-info{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.contact-info h3{
+
+    margin-bottom:20px;
+
+}
+
+.contact-info p{
+
+    margin-bottom:15px;
+
+}
+
+.contact-info i{
+
+    color:var(--primary);
+
+    margin-left:8px;
+
+}
+
+.contact-info iframe{
+
+    width:100%;
+
+    height:300px;
+
+    border:none;
+
+    border-radius:15px;
+
+    margin-top:20px;
+
+}
+
+/*=====================
+ Footer
+======================*/
+
+footer{
+
+    background:var(--dark);
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:35px 0;
+
+}
+
+footer h2{
+
+    margin-bottom:10px;
+
+}
+
+/*=====================
+ WhatsApp
+======================*/
+
+.whatsapp{
+
+    position:fixed;
+
+    bottom:25px;
+
+    left:25px;
+
+    width:60px;
+
+    height:60px;
+
+    background:#25D366;
+
+    color:#fff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:32px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+    z-index:999;
+
+}
+
+.whatsapp:hover{
+
+    transform:scale(1.1);
+
+}
+
+/*=====================
+ Responsive
+======================*/
+
+@media(max-width:992px){
+
+.hero-content,
+
+.contact-content{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+.feature-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.navbar{
+
+display:none;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.section-title h2{
+
+font-size:32px;
+
+}
+
+.feature-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.phone-grid,
+
+.service-grid,
+
+.accessories-grid,
+
+.reviews-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.container{
+
+width:94%;
+
+}
+
+}
+
+/*=====================
+ Dark Mode
+======================*/
+
+body.dark{
+
+background:#111827;
+
+color:#fff;
+
+}
+
+body.dark .header,
+
+body.dark .phone-card,
+
+body.dark .service-card,
+
+body.dark .accessory-card,
+
+body.dark .review-card,
+
+body.dark .faq-item,
+
+body.dark .contact-form,
+
+body.dark .contact-info{
+
+background:#1f2937;
+
+color:#fff;
+
+}
+
+body.dark p{
+
+color:#d1d5db;
+
+}
+
+body.dark .navbar a{
+
+color:#fff;
+
+}
+
+body.dark input,
+
+body.dark textarea{
+
+background:#374151;
+
+color:#fff;
+
+border:1px solid #4b5563;
+
+}
